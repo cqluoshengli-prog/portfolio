@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>罗利 · Web 前端 / 全栈工程师 · 作品集</title>
+  <meta name="description" content="罗利，Web 前端 / 全栈工程师，10 年+ 开发经验。可独立交付 Web 全栈项目、H5 小游戏、工具站、预约/报名/管理后台。" />
+  <meta property="og:title" content="罗利 · Web 前端 / 全栈工程师" />
+  <meta property="og:description" content="Web 全栈 · H5 小游戏 · 工具站 · 预约/报名/管理后台" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e86a33'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23fff'%3EL%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">罗</span>
+        <span class="brand-text">罗利 <em>Web 前端 / 全栈</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">项目</a>
+        <a href="#skills">技能</a>
+        <a href="#services">服务</a>
+        <a href="#process">流程</a>
+        <a href="#contact">联系</a>
+        <a class="nav-github" href="https://github.com/cqluoshengli-prog" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">WEB 前端 / 全栈工程师 · 10 年+ 开发经验</span>
+          <h1>把想法做成<br /><span>能上线的 Web 产品</span></h1>
+          <p class="lead">
+            游戏前端出身，2024 年起做 Web 全栈交付。熟悉 JavaScript / TypeScript、Vue 3 / React、Node.js / Express、SQLite / MySQL、Canvas / Cocos Creator，能独立完成从页面、接口、数据库到部署上线。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">看项目</a>
+            <a class="btn btn-ghost" href="https://booking-system-demo-5iu6.onrender.com" target="_blank" rel="noopener">在线全栈 Demo ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/cqluoshengli-prog" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="hero-tags">
+            <span>Vue 3</span><span>React</span><span>Node.js</span><span>Express</span><span>SQLite / MySQL</span><span>JWT</span><span>Canvas / Cocos</span><span>AI 辅助开发</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-head">
+            <span class="dot"></span>
+            <span>当前可接单</span>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>10+</strong><span>年开发经验</span></div>
+            <div class="stat"><strong>5</strong><span>上线 / 可玩项目</span></div>
+            <div class="stat"><strong>2</strong><span>海外工具站</span></div>
+            <div class="stat"><strong>1</strong><span>全栈 Demo</span></div>
+          </div>
+          <ul class="hero-list">
+            <li>Web 全栈：页面 + 接口 + 数据库 + 部署</li>
+            <li>H5 小游戏 / 互动营销 / Canvas 玩法</li>
+            <li>Cocos 移植、适配、性能优化</li>
+            <li>按里程碑验收，交付源码 + 文档</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PROJECTS</span>
+            <h2>项目作品</h2>
+            <p>从全栈后台到工具站、H5 小游戏，都是能点开、能玩、能看的真实项目。</p>
+          </div>
+          <a class="link-more" href="https://github.com/cqluoshengli-prog" target="_blank" rel="noopener">全部 GitHub 仓库 ↗</a>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-wide">
+            <div class="project-media project-media-collage">
+              <img src="assets/booking-home.jpg" alt="轻预约 · 预约报名管理系统首页截图" loading="lazy" />
+              <img src="assets/booking-admin.jpg" alt="轻预约 · 预约报名管理系统后台截图" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag tag-hot">Web 全栈</span>
+                <span class="tag">Vue 3</span>
+                <span class="tag">Express</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">JWT</span>
+              </div>
+              <h3>轻预约 · 预约报名管理系统</h3>
+              <p>用户在线提交预约、按手机号查进度；后台登录后看统计、筛选搜索、确认/完成/取消、导出 CSV。从页面、接口、数据库到部署完整闭环。</p>
+              <ul class="project-points">
+                <li>数据库两张表（bookings / admins），REST API + JWT 鉴权</li>
+                <li>Vue 3 实现用户端 + 管理后台，响应式布局</li>
+                <li>CSV 导出带 BOM，Excel 可直接打开</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://booking-system-demo-5iu6.onrender.com" target="_blank" rel="noopener">在线 Demo ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://booking-system-demo-5iu6.onrender.com/#/admin/login" target="_blank" rel="noopener">后台（admin / admin123）</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/cqluoshengli-prog/booking-system-demo" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-media">
+              <img src="assets/age-calculator.jpg" alt="age-calculator 年龄计算工具站截图" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Web 前端</span>
+                <span class="tag">SEO</span>
+                <span class="tag">上线</span>
+              </div>
+              <h3>age-calculator · 海外工具站</h3>
+              <p>7 个页面的年龄计算工具站：年龄差、生日倒计时、狗年龄、退休年龄等；响应式、SEO、sitemap / robots、广告位、部署上线。</p>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://youragecalc.com" target="_blank" rel="noopener">访问网站 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-media">
+              <img src="assets/baby-tools.jpg" alt="baby-tools 母婴工具内容站截图" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Web 前端</span>
+                <span class="tag">内容站</span>
+                <span class="tag">FAQ Schema</span>
+              </div>
+              <h3>baby-tools · 多页面内容站</h3>
+              <p>母婴工具 / 内容站，45+ 文件，包含长尾页、FAQ 结构化数据、响应式布局和 SEO 基础。</p>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://www.earlypregnancytools.com" target="_blank" rel="noopener">访问网站 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-media">
+              <img src="assets/gravity-merge.jpg" alt="Gravity Merge 合成小游戏截图" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">H5 小游戏</span>
+                <span class="tag">Canvas 2D</span>
+                <span class="tag">WebAudio</span>
+              </div>
+              <h3>Gravity Merge · 合成小游戏</h3>
+              <p>6 级球体合并、连锁倍率、重力每 10 次合成旋转 90°、溢出判定、WebAudio 音效、本地最高分、移动端适配，零依赖手写。</p>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="games/gravity-merge/" target="_blank" rel="noopener">在线试玩 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-wide">
+            <div class="project-media">
+              <img src="assets/tower-defense.jpg" alt="Resonance Field 塔防小游戏截图" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">H5 小游戏</span>
+                <span class="tag">Canvas 2D</span>
+                <span class="tag">实时渲染</span>
+              </div>
+              <h3>Resonance Field · 共鸣光域塔防</h3>
+              <p>塔不发射子弹，只投射能量光域；多个光域重叠时伤害成倍叠加；波间三选一强化。Canvas 实时渲染与性能优化。</p>
+              <ul class="project-points">
+                <li>光域叠加伤害计算、波次与强化逻辑</li>
+                <li>Canvas 渲染循环、粒子/光效、移动端适配</li>
+                <li>零依赖原生 JavaScript 实现</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="games/tower-defense-resonance/" target="_blank" rel="noopener">在线试玩 ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SKILLS</span>
+            <h2>技能栈</h2>
+            <p>前端为底，全栈交付；游戏前端经验带来更好的交互和性能意识。</p>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>前端</h3>
+            <div class="chips"><span>JavaScript (ES6+)</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>Vue 3</span><span>Vue Router</span><span>React</span><span>响应式布局</span></div>
+          </div>
+          <div class="skill-card">
+            <h3>后端 / 数据库</h3>
+            <div class="chips"><span>Node.js</span><span>Express</span><span>RESTful API</span><span>JWT</span><span>bcryptjs</span><span>SQLite</span><span>MySQL</span><span>CSV 导出</span></div>
+          </div>
+          <div class="skill-card">
+            <h3>游戏 / 可视化</h3>
+            <div class="chips"><span>Canvas 2D</span><span>WebGL 基础</span><span>Cocos Creator 3.x</span><span>Unity 基础</span><span>WebAudio</span><span>性能优化</span><span>移动端适配</span></div>
+          </div>
+          <div class="skill-card">
+            <h3>工程化 / 部署</h3>
+            <div class="chips"><span>Git</span><span>Vite</span><span>Webpack</span><span>npm / pnpm</span><span>Render</span><span>Vercel</span><span>Cloudflare Pages</span><span>Nginx</span><span>SEO / sitemap</span></div>
+          </div>
+          <div class="skill-card">
+            <h3>AI 提效</h3>
+            <div class="chips"><span>Trae</span><span>Cursor</span><span>Claude</span><span>ChatGPT</span><span>DeepSeek</span><span>需求拆解</span><span>代码生成</span><span>测试 / 文档</span></div>
+          </div>
+          <div class="skill-card">
+            <h3>协作</h3>
+            <div class="chips"><span>需求澄清</span><span>里程碑拆解</span><span>验收清单</span><span>远程协作</span><span>进度同步</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SERVICES</span>
+            <h2>可接的服务</h2>
+            <p>按每天 2 小时设计，只接小单和模块单；整包可排期，按里程碑验收。</p>
+          </div>
+        </div>
+        <div class="service-grid">
+          <div class="service-card">
+            <div class="service-icon">🧩</div>
+            <h3>Web 全栈整包</h3>
+            <p>企业展示、预约/报名、小商城、管理后台：页面 + 接口 + 数据库 + 部署。</p>
+            <div class="price">¥3000 – 15000 起</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🌐</div>
+            <h3>前端 / 工具站 / 落地页</h3>
+            <p>单页 / 多页展示、工具站、活动页、响应式、SEO 基础。</p>
+            <div class="price">¥800 – 3000 起</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎮</div>
+            <h3>H5 小游戏 / 互动营销</h3>
+            <p>合成、塔防、答题、抽奖、小玩法，Canvas 或 Cocos。</p>
+            <div class="price">¥1500 – 8000 起</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">⚙️</div>
+            <h3>Cocos 模块 / 适配 / 优化</h3>
+            <p>移植、横屏铺满、热区缩放、包体瘦身、帧率优化、Bug 修复。</p>
+            <div class="price">¥800 – 5000 起</div>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🛠️</div>
+            <h3>技术救火 / 咨询</h3>
+            <p>卡点排查、方案评审、代码走查，按小时计费。</p>
+            <div class="price">¥150 – 300 / 小时</div>
+          </div>
+          <div class="service-card service-card-note">
+            <h3>不接什么</h3>
+            <p>纯美术 / 原画 / UI 设计；刷单、灰产、侵权、代写；需求不清且不肯写验收标准的单。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PROCESS</span>
+            <h2>合作流程</h2>
+            <p>先把需求和验收说清楚，再开始写代码。</p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num">01</span><h3>需求确认</h3><p>页面、功能、角色、数据、部署方式、验收标准。</p></li>
+          <li><span class="step-num">02</span><h3>报价 / 里程碑</h3><p>拆成 2–4 个里程碑，每个里程碑可验收。</p></li>
+          <li><span class="step-num">03</span><h3>开发</h3><p>按里程碑推进，定期同步进度，AI 辅助编码与测试。</p></li>
+          <li><span class="step-num">04</span><h3>验收</h3><p>按验收清单逐项确认，修改 2 次以内包含在内。</p></li>
+          <li><span class="step-num">05</span><h3>尾款 / 交付</h3><p>尾款结清后交付完整源码、部署文档。</p></li>
+          <li><span class="step-num">06</span><h3>维护</h3><p>约定维护期内修复交付范围内的 Bug。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-card">
+        <div>
+          <span class="section-kicker">CONTACT</span>
+          <h2>有需求？先聊清楚再报价</h2>
+          <p>可以发参考站、需求文档或截图，我先判断能不能做、周期和报价，合适再走平台。</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://github.com/cqluoshengli-prog" target="_blank" rel="noopener">GitHub 主页 ↗</a>
+          <a class="btn btn-ghost" href="https://booking-system-demo-5iu6.onrender.com" target="_blank" rel="noopener">看全栈 Demo ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 罗利 · Web 前端 / 全栈工程师</span>
+      <span>Vue 3 · Node.js · SQLite · Canvas · Cocos · AI 辅助开发</span>
+    </div>
+  </footer>
+
+  <script>
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var id = a.getAttribute('href');
+        if (id.length > 1) {
+          var el = document.querySelector(id);
+          if (el) {
+            e.preventDefault();
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
